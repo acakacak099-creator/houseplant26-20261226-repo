@@ -1,0 +1,1 @@
+Build a fresh entry for the make.fun bounty "My Houseplant Died, One Sentence: Its Funniest Excuse": a program writing one funny sentence (1-200 chars) to /output/entry.txt, the excuse a houseplant gives its owner for dying while the owner was on holiday. Verify the bounty is free and open in the kit RULES first, write original code, test it, commit locally.
